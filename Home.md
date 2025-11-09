@@ -18,7 +18,6 @@ A simple Java socket calculator program.
 1. Run `CalcServer.java` (you must run 'CalServer.java' first!!)
 2. Run `CalClient.java`
 3. Input examples:
-    ex) 10 + 20
-        30 / 5
+    ex) 10 + 20, 30 / 5
 
 
